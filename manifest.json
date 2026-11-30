@@ -1,0 +1,17 @@
+{
+  "name": "Krishna Nirmal | Spark Science Academy",
+  "short_name": "Krishna Nirmal",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEF4FA",
+  "theme_color": "#0E3A78",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
